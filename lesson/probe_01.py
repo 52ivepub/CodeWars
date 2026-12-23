@@ -15,16 +15,16 @@
 #     print('your old')
 # else:
 #     print('Your 18 age')
-# score = 10
-# match score:
-#     case s if s >=90:
-#         print("excellent")
-#     case s if s >=75:
-#         print("good")
-#     case s if s >=60:
-#         print("satisfactory")
-#     case _:
-#         print("test lose")
+score = 10
+match score:
+    case s if s >=90:
+        print("excellent")
+    case s if s >=75:
+        print("good")
+    case s if s >=60:
+        print("satisfactory")
+    case _:
+        print("test lose")
 
 
 is_sunny = input("Сейчас солнечно?: ")
